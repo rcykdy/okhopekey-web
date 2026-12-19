@@ -344,10 +344,11 @@ button {
 .hero-brand-title {
   margin: 0;
   font-family: "Pretendard Variable", "Poppins", sans-serif;
-  font-size: clamp(3.1rem, 6.2vw, 5.25rem);
+  font-size: clamp(2.35rem, 6vw, 5.1rem);
   font-weight: 800;
-  line-height: 1.08;
+  line-height: 1.12;
   letter-spacing: -0.03em;
+  word-break: keep-all;
   background: linear-gradient(
     180deg,
     #f6e1a6 0%,
