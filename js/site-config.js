@@ -6,6 +6,7 @@
  */
 window.SITE_CONFIG = {
   brandName: "OK희망열쇠",
+  heroTitle: "부산 출장 OK희망열쇠",
   brandEnglish: "OK HOPE KEY",
   heroSubtitle: "국산 · 수입 자동차키 전문 제작",
   heroTagline: "친절 · AS · 신속한 서비스",
