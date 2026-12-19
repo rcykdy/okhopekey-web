@@ -449,6 +449,9 @@
   document.querySelectorAll("[data-brand-name]").forEach((el) => {
     el.textContent = cfg.brandName;
   });
+  document.querySelectorAll("[data-hero-title]").forEach((el) => {
+    el.textContent = cfg.heroTitle || cfg.brandName;
+  });
   document.querySelectorAll("[data-hero-subtitle]").forEach((el) => {
     el.textContent = cfg.heroSubtitle;
   });
