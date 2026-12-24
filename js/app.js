@@ -204,7 +204,7 @@
 
   function createStoryCardMarkup(story) {
     return `
-      <a href="carkey.html?id=${encodeURIComponent(story.id)}" class="story-card">
+      <a href="cases/${encodeURIComponent(story.id)}.html" class="story-card">
         <div class="story-thumb">
           <div class="story-photo-wrap">
             <img src="${story.image}" alt="${story.title}" loading="lazy" />
